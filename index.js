@@ -1,9 +1,10 @@
-const express = require('express');
-const dotenv = require('dotenv');
-const multer = require('multer');
-const fs = require('fs');
-const path = require('path');
-const { GoogleGenAI } = require('@google/genai')
+
+import express from 'express';
+import dotenv from 'dotenv';
+import multer from 'multer';
+import fs from 'fs';
+import path from 'path';
+import { GoogleGenAI } from '@google/genai';
 
 dotenv.config();
 const app = express();
